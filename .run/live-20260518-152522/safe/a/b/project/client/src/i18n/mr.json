@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "logo": "सामान्य नागरिकांसाठी लीगल एड नेव्हिगेटर",
+    "home": "होम",
+    "findHelp": "मदत शोधा",
+    "rights": "आपले हक्क",
+    "documents": "दस्तऐवज",
+    "ai": "AI सहाय्यक",
+    "emergency": "आपत्कालीन मदत",
+    "contact": "संपर्क",
+    "login": "लॉगिन",
+    "signup": "साइन अप",
+    "dashboard": "डॅशबोर्ड",
+    "logout": "लॉगआउट",
+    "language": "भाषा"
+  },
+  "hero": {
+    "title": "कायदेशीर मदत, सोप्या पद्धतीने",
+    "subtitle": "आपले हक्क. आपला मार्गदर्शक. आपला आधार.",
+    "description": "ही सेवा आपले हक्क समजून घेण्यास, कायदेशीर मदत शोधण्यास आणि आपल्या भाषेत महत्त्वाचे स्रोत मिळवण्यास मदत करते."
+  },
+  "buttons": {
+    "startLegalHelp": "कायदेशीर मदत सुरू करा",
+    "askAI": "AI सहाय्यकाला विचारा",
+    "viewDetails": "तपशील पहा",
+    "saveIssue": "समस्या जतन करा",
+    "downloadTemplate": "नमुना डाउनलोड करा",
+    "changePassword": "पासवर्ड बदला",
+    "submit": "सबमिट",
+    "send": "पाठवा",
+    "callNow": "आता कॉल करा"
+  },
+  "search": {
+    "placeholder": "आपली कायदेशीर समस्या शोधा...",
+    "popular": "लोकप्रिय जलद मदत"
+  },
+  "home": {
+    "helpTitle": "आम्ही कशी मदत करू शकतो?",
+    "helpSubtitle": "सामान्य समस्या निवडा आणि पहिले टप्पे, कागदपत्रे, कायदा व आपत्कालीन संपर्क पहा.",
+    "howTitle": "हे कसे काम करते",
+    "aiTitle": "AI कायदेशीर सहाय्यक",
+    "aiText": "सामान्य समस्यांसाठी सोपी कायदेशीर माहिती मिळवा.",
+    "emergencyTitle": "तातडीचा आधार",
+    "emergencyText": "सुरक्षा, आरोग्य किंवा स्वातंत्र्य धोक्यात असल्यास त्वरित आपत्कालीन क्रमांक वापरा."
+  },
+  "how": {
+    "step1": "आपली कायदेशीर समस्या निवडा",
+    "step2": "सोप्या प्रश्नांची उत्तरे द्या",
+    "step3": "कायदेशीर मार्गदर्शन मिळवा",
+    "step4": "कायदेशीर मदत शोधा",
+    "step5": "दस्तऐवज आणि नमुने डाउनलोड करा",
+    "step6": "गरज असल्यास आपत्कालीन सेवांशी संपर्क करा"
+  },
+  "categories": {
+    "familyIssues": "कौटुंबिक समस्या",
+    "propertyDisputes": "मालमत्ता वाद",
+    "consumerComplaints": "ग्राहक तक्रारी",
+    "womenSafety": "महिला सुरक्षा",
+    "policeFirHelp": "पोलीस आणि FIR मदत",
+    "employmentIssues": "रोजगार समस्या",
+    "tenantRentIssues": "भाडेकरू / भाडे समस्या",
+    "accidentCompensation": "अपघात भरपाई",
+    "cyberCrime": "सायबर गुन्हे",
+    "seniorCitizenRights": "ज्येष्ठ नागरिक हक्क",
+    "rtiHelp": "RTI मदत",
+    "educationRights": "शिक्षण हक्क"
+  },
+  "forms": {
+    "name": "नाव",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "confirmPassword": "पासवर्ड पुष्टी",
+    "currentPassword": "सध्याचा पासवर्ड",
+    "newPassword": "नवा पासवर्ड",
+    "subject": "विषय",
+    "message": "संदेश",
+    "forgotPassword": "पासवर्ड विसरलात?"
+  },
+  "dashboard": {
+    "welcome": "स्वागत",
+    "status": "प्रकल्प स्थिती",
+    "savedIssues": "जतन केलेल्या कायदेशीर समस्या",
+    "recentChats": "अलीकडील AI चॅट",
+    "downloads": "डाउनलोड केलेले दस्तऐवज",
+    "changePassword": "पासवर्ड बदला",
+    "noSaved": "अजून कोणतीही समस्या जतन नाही.",
+    "noChats": "अजून AI चॅट नाहीत.",
+    "noDownloads": "अजून दस्तऐवज डाउनलोड नाहीत."
+  },
+  "pages": {
+    "loginTitle": "लॉगिन",
+    "signupTitle": "खाते तयार करा",
+    "forgotTitle": "पासवर्ड विसरलात",
+    "changePasswordTitle": "पासवर्ड बदला",
+    "contactTitle": "संपर्क करा",
+    "rightsTitle": "आपले हक्क",
+    "documentsTitle": "कायदेशीर दस्तऐवज",
+    "emergencyTitle": "आपत्कालीन मदत",
+    "findHelpTitle": "कायदेशीर मदत शोधा",
+    "assistantTitle": "AI कायदेशीर सहाय्यक"
+  },
+  "emergency": {
+    "heading": "तातडीच्या मदतीसाठी आपत्कालीन संपर्क",
+    "legalAid": "कायदेशीर मदत",
+    "karnataka": "कर्नाटक कायदेशीर सेवा"
+  }
+}

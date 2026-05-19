@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "logo": "आम नागरिकों के लिए लीगल एड नेविगेटर",
+    "home": "होम",
+    "findHelp": "मदद खोजें",
+    "rights": "अपने अधिकार जानें",
+    "documents": "दस्तावेज",
+    "ai": "AI सहायक",
+    "emergency": "आपात मदद",
+    "contact": "संपर्क",
+    "login": "लॉगिन",
+    "signup": "साइन अप",
+    "dashboard": "डैशबोर्ड",
+    "logout": "लॉगआउट",
+    "language": "भाषा"
+  },
+  "hero": {
+    "title": "कानूनी मदद, आसान तरीके से",
+    "subtitle": "आपके अधिकार. आपका मार्गदर्शन. आपका साथ.",
+    "description": "यह मंच आपको अपने अधिकार समझने, कानूनी मदद खोजने और अपनी भाषा में जरूरी संसाधन पाने में मदद करता है."
+  },
+  "buttons": {
+    "startLegalHelp": "कानूनी मदद शुरू करें",
+    "askAI": "AI सहायक से पूछें",
+    "viewDetails": "विवरण देखें",
+    "saveIssue": "समस्या सहेजें",
+    "downloadTemplate": "टेम्पलेट डाउनलोड करें",
+    "changePassword": "पासवर्ड बदलें",
+    "submit": "जमा करें",
+    "send": "भेजें",
+    "callNow": "अभी कॉल करें"
+  },
+  "search": {
+    "placeholder": "अपनी कानूनी समस्या खोजें...",
+    "popular": "लोकप्रिय त्वरित मदद"
+  },
+  "home": {
+    "helpTitle": "हम आपकी कैसे मदद कर सकते हैं?",
+    "helpSubtitle": "सामान्य समस्या चुनें और शुरुआती कदम, दस्तावेज, कानून और आपात संपर्क देखें.",
+    "howTitle": "यह कैसे काम करता है",
+    "aiTitle": "AI कानूनी सहायक",
+    "aiText": "सामान्य समस्याओं के लिए सरल कानूनी जानकारी प्राप्त करें.",
+    "emergencyTitle": "तुरंत सहायता",
+    "emergencyText": "सुरक्षा, स्वास्थ्य या स्वतंत्रता पर खतरा हो तो तुरंत आपात नंबर उपयोग करें."
+  },
+  "how": {
+    "step1": "अपनी कानूनी समस्या चुनें",
+    "step2": "सरल प्रश्नों का उत्तर दें",
+    "step3": "कानूनी मार्गदर्शन पाएं",
+    "step4": "कानूनी मदद खोजें",
+    "step5": "दस्तावेज और प्रारूप डाउनलोड करें",
+    "step6": "जरूरत हो तो आपात सेवाओं से संपर्क करें"
+  },
+  "categories": {
+    "familyIssues": "परिवार संबंधी मामले",
+    "propertyDisputes": "संपत्ति विवाद",
+    "consumerComplaints": "उपभोक्ता शिकायतें",
+    "womenSafety": "महिला सुरक्षा",
+    "policeFirHelp": "पुलिस और FIR मदद",
+    "employmentIssues": "रोजगार संबंधी मामले",
+    "tenantRentIssues": "किरायेदार / किराया मामले",
+    "accidentCompensation": "दुर्घटना मुआवजा",
+    "cyberCrime": "साइबर अपराध",
+    "seniorCitizenRights": "वरिष्ठ नागरिक अधिकार",
+    "rtiHelp": "RTI मदद",
+    "educationRights": "शिक्षा अधिकार"
+  },
+  "forms": {
+    "name": "नाम",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "confirmPassword": "पासवर्ड पुष्टि",
+    "currentPassword": "वर्तमान पासवर्ड",
+    "newPassword": "नया पासवर्ड",
+    "subject": "विषय",
+    "message": "संदेश",
+    "forgotPassword": "पासवर्ड भूल गए?"
+  },
+  "dashboard": {
+    "welcome": "स्वागत है",
+    "status": "परियोजना स्थिति",
+    "savedIssues": "सहेजी गई कानूनी समस्याएं",
+    "recentChats": "हाल की AI चैट",
+    "downloads": "डाउनलोड किए दस्तावेज",
+    "changePassword": "पासवर्ड बदलें",
+    "noSaved": "अभी कोई समस्या सहेजी नहीं है.",
+    "noChats": "अभी कोई AI चैट नहीं है.",
+    "noDownloads": "अभी कोई दस्तावेज डाउनलोड नहीं है."
+  },
+  "pages": {
+    "loginTitle": "लॉगिन",
+    "signupTitle": "खाता बनाएं",
+    "forgotTitle": "पासवर्ड भूल गए",
+    "changePasswordTitle": "पासवर्ड बदलें",
+    "contactTitle": "संपर्क करें",
+    "rightsTitle": "अपने अधिकार जानें",
+    "documentsTitle": "कानूनी दस्तावेज",
+    "emergencyTitle": "आपात मदद",
+    "findHelpTitle": "कानूनी मदद खोजें",
+    "assistantTitle": "AI कानूनी सहायक"
+  },
+  "emergency": {
+    "heading": "तुरंत मदद के लिए आपात संपर्क",
+    "legalAid": "कानूनी सहायता",
+    "karnataka": "कर्नाटक कानूनी सेवा"
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Legal Aid Navigator for Common Citizens</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="brand" href="#/">
+        <span class="brand-icon">LN</span>
+        <span>Legal Aid Navigator for Common Citizens</span>
+      </a>
+      <nav>
+        <a href="#/" data-i18n="nav.home">Home</a>
+        <a href="#/find-help" data-i18n="nav.findHelp">Find Help</a>
+        <a href="#/rights" data-i18n="nav.rights">Know Your Rights</a>
+        <a href="#/documents" data-i18n="nav.documents">Documents</a>
+        <a href="#/ai" data-assistant-label>Legal Assistant</a>
+        <a href="#/emergency" data-i18n="nav.emergency">Emergency</a>
+        <a href="#/contact" data-i18n="nav.contact">Contact</a>
+        <span id="authNav" class="auth-nav"></span>
+        <div class="language-control">
+          <button id="languageButton" class="language-circle" type="button" aria-label="Choose language">EN</button>
+          <div id="languageDropdown" class="language-dropdown" hidden></div>
+        </div>
+      </nav>
+    </header>
+    <main id="app"></main>
+    <a id="profileDock" class="profile-dock" href="#/dashboard" aria-label="Open profile" hidden></a>
+    <a id="assistantFab" class="assistant-fab" href="#/ai" aria-label="Open Legal Assistant" title="Legal Assistant">
+      <span>LA</span>
+      <small data-assistant-label>Legal Assistant</small>
+    </a>
+    <footer class="footer">
+      This platform provides basic legal information, not professional legal advice. Please consult a qualified lawyer for serious cases.
+    </footer>
+    <script src="/app.js"></script>
+  </body>
+</html>

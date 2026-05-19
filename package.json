@@ -1,0 +1,20 @@
+{
+  "name": "legal-aid-navigator",
+  "version": "1.0.0",
+  "description": "Legal Aid Navigator for Common Citizens full-stack MERN application.",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n SERVER,CLIENT -c blue,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "dev:offline": "node offline-preview-server.js",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "lint": "npm run lint -w client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

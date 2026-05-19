@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "logo": "সাধারণ নাগরিকদের জন্য লিগ্যাল এইড নেভিগেটর",
+    "home": "হোম",
+    "findHelp": "সাহায্য খুঁজুন",
+    "rights": "আপনার অধিকার",
+    "documents": "নথি",
+    "ai": "AI সহায়ক",
+    "emergency": "জরুরি সাহায্য",
+    "contact": "যোগাযোগ",
+    "login": "লগইন",
+    "signup": "সাইন আপ",
+    "dashboard": "ড্যাশবোর্ড",
+    "logout": "লগআউট",
+    "language": "ভাষা"
+  },
+  "hero": {
+    "title": "আইনি সাহায্য, সহজভাবে",
+    "subtitle": "আপনার অধিকার. আপনার গাইড. আপনার সহায়তা.",
+    "description": "এই প্ল্যাটফর্ম আপনাকে অধিকার বুঝতে, আইনি সাহায্য খুঁজতে এবং নিজের ভাষায় জরুরি তথ্য পেতে সাহায্য করে."
+  },
+  "buttons": {
+    "startLegalHelp": "আইনি সাহায্য শুরু করুন",
+    "askAI": "AI সহায়ককে জিজ্ঞাসা করুন",
+    "viewDetails": "বিস্তারিত দেখুন",
+    "saveIssue": "সমস্যা সংরক্ষণ করুন",
+    "downloadTemplate": "টেমপ্লেট ডাউনলোড",
+    "changePassword": "পাসওয়ার্ড বদলান",
+    "submit": "জমা দিন",
+    "send": "পাঠান",
+    "callNow": "এখন কল করুন"
+  },
+  "search": {
+    "placeholder": "আপনার আইনি সমস্যা খুঁজুন...",
+    "popular": "জনপ্রিয় দ্রুত সাহায্য"
+  },
+  "home": {
+    "helpTitle": "আমরা কীভাবে সাহায্য করতে পারি?",
+    "helpSubtitle": "সাধারণ সমস্যা বেছে নিয়ে প্রথম পদক্ষেপ, নথি, আইন এবং জরুরি যোগাযোগ দেখুন.",
+    "howTitle": "এটি কীভাবে কাজ করে",
+    "aiTitle": "AI আইনি সহায়ক",
+    "aiText": "সাধারণ সমস্যার জন্য সহজ আইনি তথ্য পান.",
+    "emergencyTitle": "জরুরি সহায়তা",
+    "emergencyText": "নিরাপত্তা, স্বাস্থ্য বা স্বাধীনতা ঝুঁকিতে থাকলে অবিলম্বে জরুরি নম্বর ব্যবহার করুন."
+  },
+  "how": {
+    "step1": "আপনার আইনি সমস্যা নির্বাচন করুন",
+    "step2": "সহজ প্রশ্নের উত্তর দিন",
+    "step3": "আইনি নির্দেশনা পান",
+    "step4": "আইনি সাহায্য খুঁজুন",
+    "step5": "নথি ও ফরম্যাট ডাউনলোড করুন",
+    "step6": "প্রয়োজনে জরুরি পরিষেবায় যোগাযোগ করুন"
+  },
+  "categories": {
+    "familyIssues": "পারিবারিক সমস্যা",
+    "propertyDisputes": "সম্পত্তি বিরোধ",
+    "consumerComplaints": "ভোক্তা অভিযোগ",
+    "womenSafety": "নারী নিরাপত্তা",
+    "policeFirHelp": "পুলিশ ও FIR সাহায্য",
+    "employmentIssues": "চাকরি সমস্যা",
+    "tenantRentIssues": "ভাড়া সমস্যা",
+    "accidentCompensation": "দুর্ঘটনা ক্ষতিপূরণ",
+    "cyberCrime": "সাইবার অপরাধ",
+    "seniorCitizenRights": "প্রবীণ নাগরিক অধিকার",
+    "rtiHelp": "RTI সাহায্য",
+    "educationRights": "শিক্ষার অধিকার"
+  },
+  "forms": {
+    "name": "নাম",
+    "email": "ইমেল",
+    "password": "পাসওয়ার্ড",
+    "confirmPassword": "পাসওয়ার্ড নিশ্চিত করুন",
+    "currentPassword": "বর্তমান পাসওয়ার্ড",
+    "newPassword": "নতুন পাসওয়ার্ড",
+    "subject": "বিষয়",
+    "message": "বার্তা",
+    "forgotPassword": "পাসওয়ার্ড ভুলে গেছেন?"
+  },
+  "dashboard": {
+    "welcome": "স্বাগতম",
+    "status": "প্রকল্পের অবস্থা",
+    "savedIssues": "সংরক্ষিত আইনি সমস্যা",
+    "recentChats": "সাম্প্রতিক AI চ্যাট",
+    "downloads": "ডাউনলোড করা নথি",
+    "changePassword": "পাসওয়ার্ড বদলান",
+    "noSaved": "এখনও কোনো সমস্যা সংরক্ষিত নেই.",
+    "noChats": "এখনও AI চ্যাট নেই.",
+    "noDownloads": "এখনও নথি ডাউনলোড নেই."
+  },
+  "pages": {
+    "loginTitle": "লগইন",
+    "signupTitle": "অ্যাকাউন্ট তৈরি করুন",
+    "forgotTitle": "পাসওয়ার্ড ভুলে গেছেন",
+    "changePasswordTitle": "পাসওয়ার্ড বদলান",
+    "contactTitle": "যোগাযোগ করুন",
+    "rightsTitle": "আপনার অধিকার",
+    "documentsTitle": "আইনি নথি",
+    "emergencyTitle": "জরুরি সাহায্য",
+    "findHelpTitle": "আইনি সাহায্য খুঁজুন",
+    "assistantTitle": "AI আইনি সহায়ক"
+  },
+  "emergency": {
+    "heading": "তাৎক্ষণিক সাহায্যের জরুরি যোগাযোগ",
+    "legalAid": "আইনি সহায়তা",
+    "karnataka": "কর্ণাটক আইনি পরিষেবা"
+  }
+}

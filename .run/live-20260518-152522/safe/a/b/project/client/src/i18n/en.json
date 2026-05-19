@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "logo": "Legal Aid Navigator for Common Citizens",
+    "home": "Home",
+    "findHelp": "Find Help",
+    "rights": "Know Your Rights",
+    "documents": "Documents",
+    "ai": "AI Assistant",
+    "emergency": "Emergency Help",
+    "contact": "Contact",
+    "login": "Login",
+    "signup": "Sign Up",
+    "dashboard": "Dashboard",
+    "logout": "Logout",
+    "language": "Language"
+  },
+  "hero": {
+    "title": "Legal Help, Made Simple",
+    "subtitle": "Your Rights. Your Guide. Your Support.",
+    "description": "Legal Aid Navigator for Common Citizens helps you understand your rights, find legal help, and access important resources easily in your language."
+  },
+  "buttons": {
+    "startLegalHelp": "Start Legal Help",
+    "askAI": "Ask AI Assistant",
+    "viewDetails": "View Details",
+    "saveIssue": "Save Issue",
+    "downloadTemplate": "Download Template",
+    "changePassword": "Change Password",
+    "submit": "Submit",
+    "send": "Send",
+    "callNow": "Call Now"
+  },
+  "search": {
+    "placeholder": "Search your legal issue...",
+    "popular": "Popular quick help"
+  },
+  "home": {
+    "helpTitle": "How Can We Help You?",
+    "helpSubtitle": "Choose a common issue and get clear first steps, required documents, law involved, and emergency contacts.",
+    "howTitle": "How It Works",
+    "aiTitle": "AI Legal Assistant",
+    "aiText": "Ask simple questions and get rule-based legal information for common issues.",
+    "emergencyTitle": "Urgent Support",
+    "emergencyText": "Use emergency numbers immediately if safety, health, or liberty is at risk."
+  },
+  "how": {
+    "step1": "Select Your Legal Problem",
+    "step2": "Answer Simple Questions",
+    "step3": "Get Legal Guidance",
+    "step4": "Find Legal Help",
+    "step5": "Download Documents & Formats",
+    "step6": "Contact Emergency Services if Needed"
+  },
+  "categories": {
+    "familyIssues": "Family Issues",
+    "propertyDisputes": "Property Disputes",
+    "consumerComplaints": "Consumer Complaints",
+    "womenSafety": "Women Safety",
+    "policeFirHelp": "Police & FIR Help",
+    "employmentIssues": "Employment Issues",
+    "tenantRentIssues": "Tenant / Rent Issues",
+    "accidentCompensation": "Accident Compensation",
+    "cyberCrime": "Cyber Crime",
+    "seniorCitizenRights": "Senior Citizen Rights",
+    "rtiHelp": "RTI Help",
+    "educationRights": "Education Rights"
+  },
+  "forms": {
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "subject": "Subject",
+    "message": "Message",
+    "forgotPassword": "Forgot password?"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "status": "Project Status",
+    "savedIssues": "Saved Legal Issues",
+    "recentChats": "Recent AI Chats",
+    "downloads": "Downloaded Documents",
+    "changePassword": "Change Password",
+    "noSaved": "No saved issues yet.",
+    "noChats": "No recent AI chats yet.",
+    "noDownloads": "No downloaded documents yet."
+  },
+  "pages": {
+    "loginTitle": "Login",
+    "signupTitle": "Create Account",
+    "forgotTitle": "Forgot Password",
+    "changePasswordTitle": "Change Password",
+    "contactTitle": "Contact Us",
+    "rightsTitle": "Know Your Rights",
+    "documentsTitle": "Legal Documents",
+    "emergencyTitle": "Emergency Help",
+    "findHelpTitle": "Find Legal Help",
+    "assistantTitle": "AI Legal Assistant"
+  },
+  "emergency": {
+    "heading": "Emergency contacts for immediate help",
+    "legalAid": "Legal Aid",
+    "karnataka": "Karnataka Legal Services"
+  }
+}

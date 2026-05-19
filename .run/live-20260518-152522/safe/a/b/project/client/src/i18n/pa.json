@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "logo": "ਆਮ ਨਾਗਰਿਕਾਂ ਲਈ ਲੀਗਲ ਏਡ ਨੈਵੀਗੇਟਰ",
+    "home": "ਹੋਮ",
+    "findHelp": "ਮਦਦ ਲੱਭੋ",
+    "rights": "ਆਪਣੇ ਅਧਿਕਾਰ",
+    "documents": "ਦਸਤਾਵੇਜ਼",
+    "ai": "AI ਸਹਾਇਕ",
+    "emergency": "ਐਮਰਜੈਂਸੀ ਮਦਦ",
+    "contact": "ਸੰਪਰਕ",
+    "login": "ਲਾਗਇਨ",
+    "signup": "ਸਾਈਨ ਅਪ",
+    "dashboard": "ਡੈਸ਼ਬੋਰਡ",
+    "logout": "ਲਾਗਆਉਟ",
+    "language": "ਭਾਸ਼ਾ"
+  },
+  "hero": {
+    "title": "ਕਾਨੂੰਨੀ ਮਦਦ, ਆਸਾਨ ਤਰੀਕੇ ਨਾਲ",
+    "subtitle": "ਤੁਹਾਡੇ ਅਧਿਕਾਰ. ਤੁਹਾਡੀ ਗਾਈਡ. ਤੁਹਾਡਾ ਸਹਾਰਾ.",
+    "description": "ਇਹ ਪਲੇਟਫਾਰਮ ਤੁਹਾਨੂੰ ਅਧਿਕਾਰ ਸਮਝਣ, ਕਾਨੂੰਨੀ ਮਦਦ ਲੱਭਣ ਅਤੇ ਆਪਣੀ ਭਾਸ਼ਾ ਵਿੱਚ ਜ਼ਰੂਰੀ ਸਰੋਤ ਪ੍ਰਾਪਤ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ."
+  },
+  "buttons": {
+    "startLegalHelp": "ਕਾਨੂੰਨੀ ਮਦਦ ਸ਼ੁਰੂ ਕਰੋ",
+    "askAI": "AI ਸਹਾਇਕ ਨੂੰ ਪੁੱਛੋ",
+    "viewDetails": "ਵੇਰਵੇ ਵੇਖੋ",
+    "saveIssue": "ਮੁੱਦਾ ਸੰਭਾਲੋ",
+    "downloadTemplate": "ਨਮੂਨਾ ਡਾਊਨਲੋਡ",
+    "changePassword": "ਪਾਸਵਰਡ ਬਦਲੋ",
+    "submit": "ਜਮ੍ਹਾਂ ਕਰੋ",
+    "send": "ਭੇਜੋ",
+    "callNow": "ਹੁਣ ਕਾਲ ਕਰੋ"
+  },
+  "search": {
+    "placeholder": "ਆਪਣਾ ਕਾਨੂੰਨੀ ਮੁੱਦਾ ਲੱਭੋ...",
+    "popular": "ਲੋਕਪ੍ਰਿਯ ਤੇਜ਼ ਮਦਦ"
+  },
+  "home": {
+    "helpTitle": "ਅਸੀਂ ਕਿਵੇਂ ਮਦਦ ਕਰ ਸਕਦੇ ਹਾਂ?",
+    "helpSubtitle": "ਆਮ ਮੁੱਦਾ ਚੁਣੋ ਅਤੇ ਪਹਿਲੇ ਕਦਮ, ਦਸਤਾਵੇਜ਼, ਕਾਨੂੰਨ ਅਤੇ ਐਮਰਜੈਂਸੀ ਸੰਪਰਕ ਵੇਖੋ.",
+    "howTitle": "ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ",
+    "aiTitle": "AI ਕਾਨੂੰਨੀ ਸਹਾਇਕ",
+    "aiText": "ਆਮ ਮੁੱਦਿਆਂ ਲਈ ਸਧਾਰਨ ਕਾਨੂੰਨੀ ਜਾਣਕਾਰੀ ਪ੍ਰਾਪਤ ਕਰੋ.",
+    "emergencyTitle": "ਤੁਰੰਤ ਸਹਾਇਤਾ",
+    "emergencyText": "ਜੇ ਸੁਰੱਖਿਆ, ਸਿਹਤ ਜਾਂ ਆਜ਼ਾਦੀ ਖਤਰੇ ਵਿੱਚ ਹੈ ਤਾਂ ਤੁਰੰਤ ਐਮਰਜੈਂਸੀ ਨੰਬਰ ਵਰਤੋ."
+  },
+  "how": {
+    "step1": "ਆਪਣਾ ਕਾਨੂੰਨੀ ਮੁੱਦਾ ਚੁਣੋ",
+    "step2": "ਸਧਾਰਨ ਪ੍ਰਸ਼ਨਾਂ ਦੇ ਜਵਾਬ ਦਿਓ",
+    "step3": "ਕਾਨੂੰਨੀ ਮਾਰਗਦਰਸ਼ਨ ਪ੍ਰਾਪਤ ਕਰੋ",
+    "step4": "ਕਾਨੂੰਨੀ ਮਦਦ ਲੱਭੋ",
+    "step5": "ਦਸਤਾਵੇਜ਼ ਅਤੇ ਫਾਰਮੈਟ ਡਾਊਨਲੋਡ ਕਰੋ",
+    "step6": "ਲੋੜ ਹੋਣ ਤੇ ਐਮਰਜੈਂਸੀ ਸੇਵਾਵਾਂ ਨਾਲ ਸੰਪਰਕ ਕਰੋ"
+  },
+  "categories": {
+    "familyIssues": "ਪਰਿਵਾਰਕ ਮੁੱਦੇ",
+    "propertyDisputes": "ਜਾਇਦਾਦ ਵਿਵਾਦ",
+    "consumerComplaints": "ਖਪਤਕਾਰ ਸ਼ਿਕਾਇਤਾਂ",
+    "womenSafety": "ਮਹਿਲਾ ਸੁਰੱਖਿਆ",
+    "policeFirHelp": "ਪੁਲਿਸ ਅਤੇ FIR ਮਦਦ",
+    "employmentIssues": "ਰੋਜ਼ਗਾਰ ਮੁੱਦੇ",
+    "tenantRentIssues": "ਕਿਰਾਇਆ ਮੁੱਦੇ",
+    "accidentCompensation": "ਹਾਦਸਾ ਮੁਆਵਜ਼ਾ",
+    "cyberCrime": "ਸਾਈਬਰ ਅਪਰਾਧ",
+    "seniorCitizenRights": "ਵਰਿਸ਼ਠ ਨਾਗਰਿਕ ਅਧਿਕਾਰ",
+    "rtiHelp": "RTI ਮਦਦ",
+    "educationRights": "ਸਿੱਖਿਆ ਅਧਿਕਾਰ"
+  },
+  "forms": {
+    "name": "ਨਾਮ",
+    "email": "ਈਮੇਲ",
+    "password": "ਪਾਸਵਰਡ",
+    "confirmPassword": "ਪਾਸਵਰਡ ਪੁਸ਼ਟੀ",
+    "currentPassword": "ਮੌਜੂਦਾ ਪਾਸਵਰਡ",
+    "newPassword": "ਨਵਾਂ ਪਾਸਵਰਡ",
+    "subject": "ਵਿਸ਼ਾ",
+    "message": "ਸੁਨੇਹਾ",
+    "forgotPassword": "ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?"
+  },
+  "dashboard": {
+    "welcome": "ਸਵਾਗਤ",
+    "status": "ਪ੍ਰਾਜੈਕਟ ਸਥਿਤੀ",
+    "savedIssues": "ਸੰਭਾਲੇ ਕਾਨੂੰਨੀ ਮੁੱਦੇ",
+    "recentChats": "ਹਾਲੀਆ AI ਚੈਟ",
+    "downloads": "ਡਾਊਨਲੋਡ ਦਸਤਾਵੇਜ਼",
+    "changePassword": "ਪਾਸਵਰਡ ਬਦਲੋ",
+    "noSaved": "ਅਜੇ ਕੋਈ ਮੁੱਦਾ ਸੰਭਾਲਿਆ ਨਹੀਂ.",
+    "noChats": "ਅਜੇ AI ਚੈਟ ਨਹੀਂ.",
+    "noDownloads": "ਅਜੇ ਦਸਤਾਵੇਜ਼ ਡਾਊਨਲੋਡ ਨਹੀਂ."
+  },
+  "pages": {
+    "loginTitle": "ਲਾਗਇਨ",
+    "signupTitle": "ਖਾਤਾ ਬਣਾਓ",
+    "forgotTitle": "ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ",
+    "changePasswordTitle": "ਪਾਸਵਰਡ ਬਦਲੋ",
+    "contactTitle": "ਸੰਪਰਕ ਕਰੋ",
+    "rightsTitle": "ਆਪਣੇ ਅਧਿਕਾਰ",
+    "documentsTitle": "ਕਾਨੂੰਨੀ ਦਸਤਾਵੇਜ਼",
+    "emergencyTitle": "ਐਮਰਜੈਂਸੀ ਮਦਦ",
+    "findHelpTitle": "ਕਾਨੂੰਨੀ ਮਦਦ ਲੱਭੋ",
+    "assistantTitle": "AI ਕਾਨੂੰਨੀ ਸਹਾਇਕ"
+  },
+  "emergency": {
+    "heading": "ਤੁਰੰਤ ਮਦਦ ਲਈ ਐਮਰਜੈਂਸੀ ਸੰਪਰਕ",
+    "legalAid": "ਕਾਨੂੰਨੀ ਸਹਾਇਤਾ",
+    "karnataka": "ਕਰਨਾਟਕ ਕਾਨੂੰਨੀ ਸੇਵਾਵਾਂ"
+  }
+}
