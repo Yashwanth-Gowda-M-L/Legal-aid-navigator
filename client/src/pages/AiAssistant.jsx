@@ -24,14 +24,17 @@ const AiAssistant = () => {
     setLoading(true);
     try {
       const { data } = await api.post("/ai/chat", { message: userText });
-      setChat((current) => [...current, { role: "assistant", text: data.message }]);
+      const assistantReply = data.reply || data.message || "Sorry, I could not generate a response.";
+      setChat((current) => [...current, { role: "assistant", text: assistantReply }]);
     } catch (error) {
-      const serviceMessage = error.response?.data?.message || "I could not reach the assistant service right now. Please try again.";
+      const serviceReply =
+        error.response?.data?.reply ||
+        "AI service is not available right now. Please check the server API key and try again.";
       setChat((current) => [
         ...current,
         {
           role: "assistant",
-          text: `${serviceMessage}\n\n${disclaimer}`
+          text: serviceReply
         }
       ]);
     } finally {

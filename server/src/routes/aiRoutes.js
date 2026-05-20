@@ -3,26 +3,12 @@ const mongoose = require("mongoose");
 const { body } = require("express-validator");
 const AIChat = require("../models/AIChat");
 const { optionalAuth, protect } = require("../middleware/authMiddleware");
-const { generateLegalGuidance, testOpenAiConnection } = require("../utils/openAiService");
-const { getAnalystContext } = require("../utils/pythonAnalystService");
+const { DEFAULT_AI_MODEL, generateAIResponse } = require("../utils/geminiService");
 const handleValidation = require("../utils/validation");
 
 const router = express.Router();
-
-const testProvider = async (req, res, next) => {
-  try {
-    const result = await testOpenAiConnection();
-    res.status(result.ok ? 200 : 503).json({
-      ...result,
-      checkedAt: new Date().toISOString()
-    });
-  } catch (error) {
-    next(error);
-  }
-};
-
-router.get("/key-test", testProvider);
-router.get("/provider-test", testProvider);
+const disclaimer =
+  "This platform provides basic legal information, not professional legal advice. Please consult a qualified lawyer for serious cases.";
 
 router.post(
   "/chat",
@@ -32,34 +18,30 @@ router.post(
   async (req, res, next) => {
     try {
       const messageText = req.body.message;
-      const analystContext = await getAnalystContext("legal_chat_guidance", messageText);
-      const guidance = await generateLegalGuidance(messageText, analystContext);
-
-      if (!guidance) {
-        return res.status(503).json({
-          message: "AI legal assistant is unavailable right now. Check AI_PROVIDER, model, and provider configuration."
-        });
-      }
+      const reply = await generateAIResponse(messageText);
 
       if (req.user && mongoose.connection.readyState === 1) {
         await AIChat.create({
           user: req.user._id,
           question: messageText,
-          response: guidance.responseText,
-          category: guidance.category,
-          disclaimer: guidance.disclaimer
+          response: reply,
+          category: `gemini:${process.env.AI_MODEL || DEFAULT_AI_MODEL}`,
+          disclaimer
         });
       }
 
-      res.json({
-        message: guidance.responseText,
-        guidance: {
-          ...guidance,
-          analyst: analystContext?.engine || null
-        }
+      return res.json({
+        success: true,
+        reply
       });
     } catch (error) {
-      next(error);
+      console.error("AI chat route error:", error.message);
+      return res.status(error.statusCode || 500).json({
+        success: false,
+        reply:
+          "AI service is not available right now. Please check the Gemini API key, model name, quota, and network access.",
+        error: error.message
+      });
     }
   }
 );

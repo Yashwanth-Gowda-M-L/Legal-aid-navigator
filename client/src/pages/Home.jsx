@@ -12,20 +12,13 @@ const Home = () => {
   const { language, t } = useLanguage();
   const navigate = useNavigate();
   const [categories, setCategories] = useState([]);
-  const [categoryError, setCategoryError] = useState("");
   const [searchTerm, setSearchTerm] = useState("");
 
   useEffect(() => {
     api
       .get("/legal/categories")
-      .then(({ data }) => {
-        setCategories(data.categories || []);
-        setCategoryError("");
-      })
-      .catch((error) => {
-        setCategories([]);
-        setCategoryError(error.response?.data?.message || "AI legal categories are unavailable right now.");
-      });
+      .then(({ data }) => setCategories(data.categories || []))
+      .catch(() => setCategories([]));
   }, []);
 
   const localizedCategories = useMemo(() => localizeCategories(categories, t, language), [categories, language, t]);
@@ -93,7 +86,7 @@ const Home = () => {
                   {[
                     [t("home.rightsMatched", "Rights matched"), t("home.article21", "Article 21"), CheckCircle2],
                     [t("home.emergencyReady", "Emergency ready"), "112 / 100", Phone],
-                    [t("home.aiTriage", "AI triage"), t("home.ruleBased", "AI-powered"), MessageCircle],
+                    [t("home.aiTriage", "AI triage"), t("home.ruleBased", "Rule-based"), MessageCircle],
                     [t("home.documentsSnapshot", "Documents"), t("home.formatsCount", "8 formats"), Search]
                   ].map(([label, value, SnapshotIcon]) => (
                     <div key={label} className="rounded-2xl border border-slate-200 bg-white p-4">
@@ -158,11 +151,6 @@ const Home = () => {
             <CategoryCard key={category.slug} category={category} />
           ))}
         </div>
-        {categoryError ? (
-          <div className="mt-8 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm font-semibold text-amber-900">
-            {categoryError}
-          </div>
-        ) : null}
       </section>
 
       <section className="bg-white py-16">

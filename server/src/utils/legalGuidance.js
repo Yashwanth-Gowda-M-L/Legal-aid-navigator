@@ -1,4 +1,5 @@
-const { FALLBACK_DISCLAIMER } = require("./openAiService");
+const FALLBACK_DISCLAIMER =
+  "This platform provides basic legal information, not professional legal advice. Please consult a qualified lawyer for serious cases.";
 
 const getLegalGuidance = () => ({
   category: "AI legal guidance",

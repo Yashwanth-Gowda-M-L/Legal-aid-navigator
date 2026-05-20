@@ -27,9 +27,8 @@ legal-aid-navigator/
 - Protected dashboard route
 - JWT authentication with hashed passwords
 - MongoDB models for users, contact messages, AI chats, saved issues, and document downloads
-- Provider-flexible LLM legal assistant at `POST /api/ai/chat` using OpenAI, local Ollama, Hugging Face, or OpenAI-compatible servers
-- AI-generated legal categories with details pages
-- Optional Python analyst hook using Hugging Face `transformers` tokenization and pipelines when Python is installed
+- Google Gemini legal assistant at `POST /api/ai/chat`
+- Static legal categories with details pages
 - Document templates and downloadable text formats
 
 ## Setup
@@ -78,59 +77,12 @@ JWT_SECRET=replace_with_a_long_random_secret
 JWT_EXPIRES_IN=7d
 CLIENT_URL=http://localhost:5173
 
-AI_PROVIDER=auto
-LLM_PROVIDER_ORDER=ollama,huggingface,openai
-LLM_TIMEOUT_MS=20000
-
-AI_API_KEY=
-OPENAI_API_KEY=
-OPENAI_BASE_URL=
-OPENAI_MODEL=gpt-4o-mini
-OPENAI_CATEGORY_MODEL=gpt-4o-mini
-
-OLLAMA_BASE_URL=http://localhost:11434
-OLLAMA_MODEL=llama3.2:3b
-OLLAMA_CATEGORY_MODEL=llama3.2:3b
-
-HF_API_KEY=
-HF_MODEL=mistralai/Mistral-7B-Instruct-v0.3
-HF_CATEGORY_MODEL=mistralai/Mistral-7B-Instruct-v0.3
-
-AI_TEMPERATURE_CHAT=0.4
-AI_TEMPERATURE_CATEGORIES=0.55
-AI_TEMPERATURE_CATEGORY_DETAIL=0.35
-AI_TEMPERATURE_TEST=0
-
-ENABLE_PYTHON_ANALYST=true
-PYTHON_ANALYST_BIN=python,python3,py
-LEGAL_ANALYST_MODEL=facebook/bart-large-mnli
-TRANSFORMERS_LOCAL_ONLY=false
+AI_PROVIDER=gemini
+GEMINI_API_KEY=
+AI_MODEL=gemini-2.5-flash
 ```
 
-The assistant uses `AI_PROVIDER` to choose an LLM. Set `AI_PROVIDER=ollama` for a local open-source model, `AI_PROVIDER=huggingface` for hosted open-source models, `AI_PROVIDER=openai` for OpenAI, or provide a fallback list such as `ollama,huggingface,openai`. Legal chat responses and legal categories are generated at request time through the selected LLM provider.
-
-Local open-source Ollama example:
-
-```bash
-ollama pull llama3.2:3b
-ollama serve
-```
-
-Then set:
-
-```env
-AI_PROVIDER=ollama
-OLLAMA_MODEL=llama3.2:3b
-```
-
-Optional Python analyst setup:
-
-```bash
-cd server
-pip install -r requirements-analyst.txt
-```
-
-When Python and `transformers` are available, the backend adds local tokenizer/pipeline analysis as weak context for the LLM prompt. If Python is not installed, the Node API still runs without that local analyst context.
+The assistant uses your Google Gemini API key through the `@google/generative-ai` SDK.
 
 ### 3. Frontend environment
 
@@ -189,8 +141,6 @@ Health check: `http://localhost:5000/api/health`
 - `POST /api/auth/change-password`
 - `GET /api/user/profile`
 - `POST /api/contact`
-- `GET /api/ai/key-test`
-- `GET /api/ai/provider-test`
 - `POST /api/ai/chat`
 - `GET /api/legal/categories`
 - `GET /api/legal/categories/:slug`

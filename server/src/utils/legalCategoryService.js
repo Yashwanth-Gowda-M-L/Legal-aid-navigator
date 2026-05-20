@@ -1,79 +1,53 @@
-const { generateLegalCategories, generateLegalCategory } = require("./openAiService");
-const { getAnalystContext } = require("./pythonAnalystService");
-
-const CATEGORY_CACHE_TTL_MS = Number(process.env.AI_CATEGORY_CACHE_TTL_MS || 30 * 60 * 1000);
+const { categories: staticCategories } = require("../data/legalCategories");
 
 let categoryCache = {
-  categories: [],
-  createdAt: 0
+  categories: staticCategories,
+  createdAt: Date.now()
 };
 
 const isCacheFresh = () =>
-  categoryCache.categories.length > 0 && Date.now() - categoryCache.createdAt < CATEGORY_CACHE_TTL_MS;
+  categoryCache.categories.length > 0;
 
-const serviceUnavailable = () => {
-  const error = new Error("AI legal category service is unavailable. Check AI_PROVIDER, model, and provider configuration.");
-  error.statusCode = 503;
+const notFound = (slug) => {
+  const error = new Error(`Legal category not found: ${slug}`);
+  error.statusCode = 404;
   return error;
 };
 
-async function getLegalCategories({ refresh = false } = {}) {
-  if (!refresh && isCacheFresh()) {
-    return {
-      categories: categoryCache.categories,
-      source: "cache",
-      generatedAt: new Date(categoryCache.createdAt).toISOString()
-    };
-  }
-
-  const analystContext = await getAnalystContext(
-    "legal_category_generation",
-    "Generate common citizen legal-aid categories for India."
-  );
-  const categories = await generateLegalCategories(analystContext);
-
-  if (!categories || !categories.length) {
-    throw serviceUnavailable();
-  }
-
+const refreshStaticCache = () => {
   categoryCache = {
-    categories,
+    categories: staticCategories,
     createdAt: Date.now()
   };
+};
+
+async function getLegalCategories({ refresh = false } = {}) {
+  if (refresh || !isCacheFresh()) {
+    refreshStaticCache();
+  }
 
   return {
-    categories,
-    source: "openai",
-    analyst: analystContext?.engine || null,
+    categories: categoryCache.categories,
+    source: "static",
     generatedAt: new Date(categoryCache.createdAt).toISOString()
   };
 }
 
 async function getLegalCategory(slug) {
-  if (isCacheFresh()) {
-    const cached = categoryCache.categories.find((item) => item.slug === slug);
-
-    if (cached) {
-      return {
-        category: cached,
-        source: "cache",
-        generatedAt: new Date(categoryCache.createdAt).toISOString()
-      };
-    }
+  if (!isCacheFresh()) {
+    refreshStaticCache();
   }
 
-  const analystContext = await getAnalystContext("legal_category_detail", slug);
-  const category = await generateLegalCategory(slug, analystContext);
+  const category = categoryCache.categories.find((item) => item.slug === slug);
 
   if (!category) {
-    throw serviceUnavailable();
+    throw notFound(slug);
   }
 
   return {
     category,
-    source: "openai",
-    analyst: analystContext?.engine || null,
-    generatedAt: new Date().toISOString()
+    source: "static",
+    generatedAt: new Date(categoryCache.createdAt).toISOString()
   };
 }
 

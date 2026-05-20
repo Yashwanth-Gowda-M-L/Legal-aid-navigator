@@ -9,20 +9,13 @@ import { getSearchText, localizeCategories } from "../utils/legalLocalization";
 const FindHelp = () => {
   const { language, t } = useLanguage();
   const [categories, setCategories] = useState([]);
-  const [categoryError, setCategoryError] = useState("");
   const [query, setQuery] = useState("");
 
   useEffect(() => {
     api
       .get("/legal/categories")
-      .then(({ data }) => {
-        setCategories(data.categories || []);
-        setCategoryError("");
-      })
-      .catch((error) => {
-        setCategories([]);
-        setCategoryError(error.response?.data?.message || "AI legal categories are unavailable right now.");
-      });
+      .then(({ data }) => setCategories(data.categories || []))
+      .catch(() => setCategories([]));
   }, []);
 
   const localizedCategories = localizeCategories(categories, t, language);
@@ -81,11 +74,6 @@ const FindHelp = () => {
             {filtered.map((category) => (
               <CategoryCard key={category.slug} category={category} />
             ))}
-            {categoryError ? (
-              <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm font-semibold text-amber-900 sm:col-span-2 xl:col-span-3">
-                {categoryError}
-              </div>
-            ) : null}
           </div>
         </div>
       </section>
